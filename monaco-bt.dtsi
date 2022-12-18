@@ -1,0 +1,16 @@
+#include <dt-bindings/interconnect/qcom,monaco.h>
+#include <dt-bindings/soc/qcom,ipcc.h>
+
+&soc {
+	bluetooth: bt_wcn3990 {
+		compatible = "qcom,qcc5100";
+
+		status = "ok";
+	};
+};
+
+
+&qupv3_se5_4uart {
+	status = "ok";
+};
+

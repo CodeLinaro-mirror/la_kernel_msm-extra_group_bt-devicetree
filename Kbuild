@@ -7,6 +7,11 @@ dtbo-y += waipio-bt.dtbo
 dtbo-y += waipio-kiwi-bt.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_MONACO),y)
+dtbo-y += monaco-bt.dtbo
+dtbo-y += monaco-bt-standalone-idp-v1.dtbo
+endif
+
 always-y        := $(dtb-y) $(dtbo-y)
 subdir-y        := $(dts-dirs)
 clean-files     := *.dtb *.dtbo
