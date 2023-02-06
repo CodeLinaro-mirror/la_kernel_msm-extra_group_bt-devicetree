@@ -9,7 +9,7 @@ endif
 
 ifeq ($(CONFIG_ARCH_MONACO),y)
 dtbo-y += monaco-bt.dtbo
-dtbo-y += monaco-bt-standalone-idp-v1.dtbo
+dtbo-y += monaco-bt-standalone.dtbo
 endif
 
 always-y        := $(dtb-y) $(dtbo-y)
