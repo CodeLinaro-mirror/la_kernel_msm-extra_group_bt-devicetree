@@ -14,6 +14,19 @@
 		qcom,bt-vdd-pa-config = <3304000 3304000 1 0>;
 		status = "ok";
 	};
+	slim_msm: slim@A5C0000 {
+		status =  "ok";
+		ngd@1 {
+			reg = <1>;
+			#address-cells = <1>;
+			#size-cells = <1>;
+			//slimbus child nodes
+			slimbus: btfmslim-driver {
+					compatible = "slim217,221";
+					reg = <1 0>;
+			};
+		};
+	};
 };
 
 &qupv3_se5_4uart {
